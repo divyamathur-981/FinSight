@@ -2,6 +2,8 @@
 
 Developed by Divya Mathur.
 
+See it live here 🚀 - https://finsight-by-divya.streamlit.app/
+
 Five-module Streamlit academic application: Banking Analytics, ML & Prediction, Stock Portfolio, ARDL & Dynamic Models, and Algorithmic Trading. Includes all agreed P0, P1 and P2 features, with advanced controls kept in expanders. The two original datasets remain independent. Not financial advice.
 
 ## Quick start
