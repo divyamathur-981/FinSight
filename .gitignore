@@ -3,9 +3,5 @@ __pycache__/
 *.pyc
 .streamlit/secrets.toml
 .env
-data/*.xlsx
-data/*.csv
-/Divya_FA (1).xlsx
-/Divya Mathur.csv
 /bank_fundamentals.xlsx
 /portfolio_returns.csv
